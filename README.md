@@ -1,6 +1,6 @@
-# 🎫 StudentEvents - Event Ticketing System
+# StudentEvents — Event ticketing prototype
 
-A modern, full-stack event ticketing platform designed for student organizations and educational institutions.
+An exploratory full-stack project for student-event registration, ticket purchasing and staff ticket validation. The repository documents a historical implementation; the current availability, security and production readiness of hosted services have not been independently verified.
 
 ## 🌟 Features
 
@@ -22,9 +22,9 @@ A modern, full-stack event ticketing platform designed for student organizations
 - **Admin Panel**: https://afterstateevents.netlify.app/admin
 - **Worker Panel**: https://afterstateevents.netlify.app/worker
 
-### Deployment Status
-- ✅ **Backend (Railway)**: Fully operational
-- ⚠️ **Frontend (Netlify)**: Requires manual deployment trigger
+### Historical deployment status
+
+The links above are retained as historical references; current availability is unverified.
 
 **See [DEPLOYMENT_STATUS_REPORT.md](./DEPLOYMENT_STATUS_REPORT.md) for detailed deployment information.**
 
@@ -117,9 +117,9 @@ studentevents/
 - **Admin Panel**: [Your site]/admin/
 - **Worker Interface**: [Your site]/worker/
 
-### Demo Accounts
-- **Admin**: admin@studentevents.com / admin123
-- **Worker**: john.worker@studentevents.com / worker123
+### Demo accounts
+
+Create local test accounts for development. Do not reuse historical demo credentials or expose privileged accounts on a public deployment.
 
 ## 🚀 Deployment
 
@@ -232,16 +232,6 @@ This project is licensed under the MIT License.
 - **Database Issues**: Verify DATABASE_URL and run migrations
 - **Payment Issues**: Confirm Stripe keys and webhook setup
 
-## 🎉 Success Stories
+## Project status
 
-This system has been successfully deployed by:
-- University student organizations
-- Educational institutions
-- Community event organizers
-- Non-profit organizations
-
----
-
-**🚀 Ready to get started?** Run `node setup-environment.js` and have your event ticketing system running locally in just 5 minutes!
-
-**⭐ If this project helped you, please give it a star on GitHub!**
+This repository is retained as a development project. Deployment, payment processing, security and operational readiness require fresh verification before real-world use.
